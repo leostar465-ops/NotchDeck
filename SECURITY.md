@@ -8,7 +8,7 @@ Found a problem? Please email sohaib.ahmad.khan@gmail.com before posting it publ
 | --- | --- | --- |
 | Calendars | Next meeting and reminders | After you press "Allow calendar access" |
 | Camera | Mirror | Only while the mirror is showing; nothing is recorded |
-| Automation | Spotify and Music controls | When one of them is running |
+| Automation | Spotify and Music controls | When one of them is running and macOS reports nothing playing |
 | Accessibility | Window tiling, volume and brightness keys, pasting snippets | Off until you turn them on |
 | Screen Recording | Grab text | Only for the box you drag; the picture is deleted straight after |
 
@@ -36,6 +36,7 @@ A web search, a Join button or an email to the founder opens in your browser or 
 - Tasks, notes and snippets are **not** encrypted, on disk or in the iCloud Drive folder. Put anything private in the vault. Moving a note there removes the readable copy from the sync files, but iCloud, Time Machine or another backup may keep older versions.
 - Sync trusts your Apple Account: whoever can write to your iCloud Drive can change synced tasks, notes and snippets. They can't read or change the vault without its password.
 - Nothing here protects against malware already running as you, or someone using your Mac while the vault is open.
+- The Media tab reads what is playing in any app, including the title of a video in your browser, from macOS itself. It is shown in the notch and not saved or sent anywhere.
 - The app isn't sandboxed: tiling windows and handling media keys isn't possible from the sandbox.
 - It isn't signed with an Apple Developer ID or notarized, so macOS can't confirm who made it. For the first install, download it only from this repository's Releases page. You can compare the checksum:
 
