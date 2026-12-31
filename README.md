@@ -6,6 +6,13 @@ Your MacBook's notch, put to work. Move the pointer onto it and it opens into yo
 
 **[Download the latest version](https://github.com/leostar465-ops/NotchDeck/releases/latest)** · macOS 14 or later · Apple silicon and Intel · works on Macs without a notch too
 
+<p>
+<img src="images/1-everything.png" width="49%" alt="One notch, your whole day: every NotchDeck feature">
+<img src="images/2-vault.png" width="49%" alt="The vault: encrypted notes and logins">
+<img src="images/3-quick.png" width="49%" alt="The Quick bar: type it, it's done">
+<img src="images/4-windows.png" width="49%" alt="Window snapping, volume and AirPods battery in the notch">
+</p>
+
 ## Install
 
 1. Download `NotchDeck-<version>.zip` and open it.
@@ -22,8 +29,6 @@ You do this once. After that NotchDeck finds updates itself and asks before inst
 ## Ideas and problems
 
 In the app: **Settings → Open email**. Or write to sohaib.ahmad.khan@gmail.com.
-
-<img src="images/poster.png" width="420" alt="NotchDeck features">
 
 ## Copyright
 
