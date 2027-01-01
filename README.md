@@ -15,7 +15,7 @@ Your MacBook's notch, put to work. Move the pointer onto it and it opens into yo
 
 ## Install
 
-1. Download **[NotchDeck-0.8.0.dmg](https://github.com/leostar465-ops/NotchDeck/releases/download/v0.8.0/NotchDeck-0.8.0.dmg)** in your web browser and open it.
+1. Download **[NotchDeck-0.8.1.dmg](https://github.com/leostar465-ops/NotchDeck/releases/download/v0.8.1/NotchDeck-0.8.1.dmg)** in your web browser and open it.
 2. Drag **NotchDeck** into **Applications**, then open it from there.
 3. macOS will say it can't check the app, because it isn't registered with Apple's paid developer program. Press **Done**.
 4. Go to **System Settings → Privacy & Security**, scroll down and press **Open Anyway**.
